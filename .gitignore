@@ -1,0 +1,34 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local working files
+scratch/
+local/
+*.local.md
+*.draft.md
+*.wip.md
+
+# Private examples (add your own ideas here without committing them)
+examples/private/
+layers/private/
+
+# Node (if any tooling is added later)
+node_modules/
+
+# Python (if any tooling is added later)
+__pycache__/
+*.pyc
+.env
